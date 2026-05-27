@@ -1,0 +1,17 @@
+
+
+.navlink{
+    text-decoration: none;
+    text-decoration-style: none;
+    color: #691e06ff;
+    font-size: 20px;
+    font-weight: bold;
+
+
+}
+.link_header{
+    margin: 10px 20px;
+   display: inline-flex;
+
+    
+}
